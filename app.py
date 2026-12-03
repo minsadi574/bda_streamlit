@@ -15,7 +15,7 @@ st.set_page_config(page_title="Sales Dashboard", page_icon=":material/bar_chart:
 
 # A path relative to THIS file works in Colab, on your laptop and on Streamlit Cloud.
 # (A hard-coded path such as /content/sales_data.csv only works in Colab.)
-DATA_PATH = Path(__file__).parent / "data" / "sales_data.csv"
+DATA_PATH = Path(__file__).parent / "sales_data.csv"
 
 
 # ---------------------------------------------------------------------------
